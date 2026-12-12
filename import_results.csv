@@ -1,0 +1,7 @@
+repetition,database,documents,verified_count,duration_seconds,throughput_docs_per_second
+1,ArangoDB,100000,100000,4.970278,20119.6
+1,CouchDB,100000,100000,14.250113,7017.49
+2,CouchDB,100000,100000,17.932698,5576.41
+2,ArangoDB,100000,100000,3.860963,25900.28
+3,ArangoDB,100000,100000,3.704158,26996.69
+3,CouchDB,100000,100000,19.047279,5250.09

@@ -1,0 +1,7 @@
+repetition,database,documents_read,avg_latency_ms,p95_latency_ms,p99_latency_ms,duration_seconds,throughput_docs_per_second
+1,ArangoDB,1000,11.3815,24.5674,30.5731,11.3836,87.85
+1,CouchDB,1000,13.4585,27.9384,33.0852,13.4676,74.25
+2,CouchDB,1000,12.571,27.7797,28.6142,12.5794,79.5
+2,ArangoDB,1000,10.1983,25.1317,26.7783,10.2003,98.04
+3,ArangoDB,1000,9.3304,25.1209,26.6894,9.3325,107.15
+3,CouchDB,1000,12.538,27.026,28.0712,12.5467,79.7

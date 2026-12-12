@@ -1,0 +1,8 @@
+{
+  "dataset": "academic_dataset.jsonl",
+  "records": 100000,
+  "format": "JSON Lines (JSONL)",
+  "seed": 20261212,
+  "synthetic_data": true,
+  "sha256": "4f6e2d442e88e88d3afa2be11ef5a658f497d5b7ff3ea777d2383328f77cc1e6"
+}
