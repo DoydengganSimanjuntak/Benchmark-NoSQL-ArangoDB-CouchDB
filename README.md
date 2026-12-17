@@ -213,3 +213,10 @@ Beberapa keterbatasan penelitian ini adalah:
 
 - Doy Denggan Simanjuntak (12S24033)
 - Pedro Simangunsong (12S24011)
+
+## Team Contributions
+
+- Doy Denggan Simanjuntak: ArangoDB configuration,
+  benchmark execution, and performance analysis.
+- Pedro Simangunsong: Apache CouchDB research,
+  benchmark methodology, and comparative analysis.
